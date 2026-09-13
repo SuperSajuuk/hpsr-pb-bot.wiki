@@ -1,7 +1,7 @@
 This page documents the requirements around the /pb/ endpoint, and its extended functionality.
 
-> [!INFO]
-> At some point, PB will be brought into alignment with the logic for the /run/ endpoint, so that sub-categories can be part of the "flags" optional argument. For now, "flags" in PB is only for setting console/emulator or a player override.
+> [!INFORMATION]
+> At some point, internal handling of the /pb/ endpoint will be brought into alignment with the logic for the /run/ endpoint, so that sub-categories can be part of the "flags" optional argument. For now, "flags" in PB is only for setting console/emulator or a player override.
 
 > [!WARNING]
 > Searching a users' Personal Bests is a **slow operation**. Unlike looking up a specific run and getting a small response output that is easily processable, the PB endpoint returns ALL personal bests, which can potentially result in having thousands of runs, which have to be filtered.
