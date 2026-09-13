@@ -1,3 +1,6 @@
 This wiki intends to document the usage instructions and other information around using the bot when deployed to a production environment. Use the sub-pages to navigate per-game specific requirements and information.
 
-Anything generic will be documented in the main page.
+Anything generic will be documented on this page.
+
+- [Latest Runs](/SuperSajuuk/hpsr-pb-bot/wiki/Latest-Runs)
+- [Personal Bests](/SuperSajuuk/hpsr-pb-bot/wiki/Personal-Bests) - under construction
