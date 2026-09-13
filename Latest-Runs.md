@@ -45,8 +45,8 @@ The primary value is the most likely key that people will use to trigger this ca
 | Warpless         | `warpless` | `None`           |
 
 # Flags
-This is an optional argument after <category>: it supports any additional values that users may include.
+This is an optional argument after `<category>`: it supports any additional values that users may include.
 
 Category extensions, multiruns and complex LEGO Games boards have additional values or requirements, please refer to the relevant subpage for additional arguments that are needed.
 
-All uses of `!run` support the `--player=<player_name>` override. This argument is used when you are looking for a run from a player who is not defined in the <owner> parameter of the /run/ route.
+All uses of `!run` support the `--player=<player_name>` override. This argument is used when you are looking for a run from a player who is not defined in the `<owner>` parameter of the /run/ route.
