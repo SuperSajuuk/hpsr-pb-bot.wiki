@@ -4,9 +4,9 @@ This page documents the requirements around the /pb/ endpoint, and its extended 
 > At some point, internal handling of the /pb/ endpoint will be brought into alignment with the logic for the /run/ endpoint, so that sub-categories can be part of the "flags" optional argument. For now, "flags" in PB is only for setting console/emulator or a player override.
 
 > [!WARNING]
-> Searching a users' Personal Bests is a **slow operation**. Unlike looking up a specific run and getting a small response output that is easily processable, the PB endpoint returns ALL personal bests, which can potentially result in having thousands of runs, which have to be filtered.
+> Searching a users' Personal Bests is a **slow operation**. Unlike looking up a specific run and getting a small response output that is easily processable, the PB endpoint returns ALL personal bests that the user has. As a result, if a runner is particularly active in the community, their PB list could return thousands of runs, which then have to be filtered client-side, rather than being filtered automatically by the SRDC API.
 > 
-> If you just want a specific run, we recommend using the /run/ endpoint, which has much more specific client-side filtering support available, which ensures that speedrun.com only returns a small number of results connected to the board.
+> If you just want to find a specific run, we recommend using the /run/ endpoint, which has much more specific client-side filtering support available, which ensures that speedrun.com only returns a small number of results connected to the board. The output of /run/ will almost always be the same as /pb/, but comes with the benefit that SRDC handles a large amount of the filtering for the end user, with this web app performing a modest amount of filtering on the returned result set to find the requested run.
 >
 > For more information on how the /run/ endpoint works, refer to the [Latest Runs](https://github.com/SuperSajuuk/hpsr-pb-bot/wiki/Latest-Runs) wiki page.
 
