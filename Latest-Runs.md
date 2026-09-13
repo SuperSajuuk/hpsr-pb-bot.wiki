@@ -50,3 +50,8 @@ This is an optional argument after `<category>`: it supports any additional valu
 Category extensions, multiruns and complex LEGO Games boards have additional values or requirements, please refer to the relevant subpage for additional arguments that are needed.
 
 All uses of `!run` support the `--player=<player_name>` override. This argument is used when you are looking for a run from a player who is not defined in the `<owner>` parameter of the /run/ route.
+
+# Examples
+- `!run hp1 pc any --player=nixxo` -> Looks for the most recent run in HP1 PC Any% for player "nixxo".
+- `!run hp1 ps1 100 --player=nixxo` -> Looks for the most recent run in HP1 PS1 100% for player "nixxo".
+- `!run hp1 ps1 100` -> Looks for the most recent run in HP1 PS1 100% for the channel owner.
