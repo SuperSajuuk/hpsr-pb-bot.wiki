@@ -15,7 +15,29 @@ The following Category Extension "games" are supported. These are provided in th
 # Top Board
 The following Category Extension top boards are supported. These are provided in the "category" argument of /run/.
 
-Many of these top boards have aliases: for those boards with no aliases, the appropriate cell will be blank.
+NB: Multiruns top-board should NOT be confused with the Multiruns mode.
+
+| Top Board   | Primary  | Aliases                            |
+|-------------|----------|------------------------------------|
+| 1PC         | `1pc`    | `hp1pc`                            |
+| 2PC         | `2pc`    | `hp2pc`                            |
+| 3PC         | `3pc`    | `hp3pc`                            |
+| 4PC         | `4pc`    | `hp4pc`                            |
+| 5PC         | `5pc`    | `hp5pc`                            |
+| 6PC         | `6pc`    | `hp6pc`                            |
+| Single Year | `sy`     | `singleyear`                       |
+| Insane%     | `insane` | `ins`                              |
+| Multiruns   | `mr`     | `hpmr`, `multiruns`, `hpmultiruns` |
+| 1PS1        | `1ps1`   | `hp1ps1`                           |
+| 2PS1        | `2ps1`   | `hp2ps1`                           |
+| 4PSP        | `4psp`   | `hp4psp`                           |
+| 5PSP        | `5psp`   | `hp5psp`                           |
+| DVD Games   | `dvd`    | `dvdgames`, `hpdvdgames`           |
+
+# Categories
+The following categories are supported. These are the sub-categories under each top board (eg 100% Glitchless). These are passed in the [flags] argument and captured appropriately.
+
+Many of these categories have aliases: for those categories with no aliases, the appropriate cell will be blank.
 
 | Category                 | Primary      | Aliases                                                                                                                            |
 |--------------------------|--------------|------------------------------------------------------------------------------------------------------------------------------------|
