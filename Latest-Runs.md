@@ -6,7 +6,7 @@ Looking up runs can be achieved using the following command structure:
 !run <game> <platform> <category> [flags]
 ```
 
-## Game
+# Game
 Game is either a supported game that can be looked up on main boards, or a mode switcher for a specific type of run:
 - To look up category extension boards, "game" should be set to `ce` or `catext`. For details on how to use the command for Category Extensions, refer to the [Category Extensions](/SuperSajuuk/hpsr-pb-bot/wiki/LR-Category-Extensions) page.
 - To look up multirun boards, "game" should be set to one of: `multirun`, `multi`, `mr`. For details on how to use the command for Multi-run boards, refer to the [Multiruns](/SuperSajuuk/hpsr-pb-bot/wiki/LR-Multiruns) page.
@@ -14,7 +14,7 @@ Game is either a supported game that can be looked up on main boards, or a mode 
 
 For the list of supported games/values for this parameter, refer to [Supported Games](/SuperSajuuk/hpsr-pb-bot/wiki/LR-Games).
 
-## Platform
+# Platform
 These codes are based on a normal run. If you have set the `game` argument to Category Extensions, Multiruns or LEGO Games (Complex), please refer to the appropriate sub-page for relevant values that fit into this parameter.
 
 | Code   | Platform             |
@@ -29,7 +29,7 @@ These codes are based on a normal run. If you have set the `game` argument to Ca
 | `xbox` | Microsoft Xbox 360   |
 | `pc`   | PC                   |
 
-## Categories 
+# Categories 
 These codes are based on normal run boards. As before, if you are looking for details relating to Category Extensions, Multiruns or LEGO Games, refer to the appropriate sub-pages.
 
 The primary value is the most likely key that people will use to trigger this category. Aliases are alternative values that are internally mapped to the same category for convenience. If no aliases are available, then the appropriate cell will be `None`.
