@@ -13,7 +13,7 @@ The following Category Extension "games" are supported. These are provided in th
 | Ratchet & Clank Category Extensions   | `rac`    |
 
 # Top Board
-The following Category Extension top boards are supported. These are provided in the "board" argument of /run/.
+The following Category Extension top boards are supported. These are provided in the "category" argument of /run/.
 
 Many of these top boards have aliases: for those boards with no aliases, the appropriate cell will be blank.
 
