@@ -41,17 +41,17 @@ When doing this for a CE or multirun, you should use the full name: eg `hp1pc`.
 # Categories 
 These codes are based on normal run boards. As before, if you are looking for details relating to Category Extensions, Multiruns or LEGO Games, refer to the appropriate sub-pages.
 
-The primary value is the most likely key that people will use to trigger this category. Aliases are alternative values that are internally mapped to the same category for convenience. If no aliases are available, then the appropriate cell will be `None`.
+The primary value is the most likely key that people will use to trigger this category. Aliases are alternative values that are internally mapped to the same category for convenience. If no aliases are available, then the appropriate cell will be blank.
 
 | Category         | Primary    | Aliases          |
 |------------------|------------|------------------|
-| Any%             | `any`      | `None`           |
+| Any%             | `any`      |                  |
 | 100%             | `100`      | `hundo`          |
 | Glitchless       | `gless`    | `glitchless`     |
 | No Major Skips   | `nms`      | `nomajorskips`   |
 | Any% No EDS      | `noeds`    | `anynoeds`       |
 | All Wizard Cards | `awc`      | `allwizardcards` |
-| Warpless         | `warpless` | `None`           |
+| Warpless         | `warpless` |                  |
 
 # Flags
 This is an optional argument after `<category>`: it supports any additional values that users may include.
