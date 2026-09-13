@@ -23,9 +23,11 @@ NB: Multiruns top-board should NOT be confused with the Multiruns mode.
 | DVD Games   | `dvd`    | `dvdgames`, `hpdvdgames`           |
 
 # Categories
-The following categories are supported. These are the sub-categories under each top board (eg 100% Glitchless). These are passed in the [flags] argument and captured appropriately.
+The following categories are supported. These are the sub-categories under each top board (eg 100% Glitchless).
 
 Many of these categories have aliases: for those categories with no aliases, the appropriate cell will be blank.
+
+The value used for a category -- whether it is the primary value, or an alias -- must be part of the [flags] argument. See the examples for more information.
 
 | Category                 | Primary      | Aliases                                                                                                                            |
 |--------------------------|--------------|------------------------------------------------------------------------------------------------------------------------------------|
@@ -91,3 +93,6 @@ Many of these categories have aliases: for those categories with no aliases, the
 | HP7.2 100%               | `72100`      | `hp72100`, `hp72hundo`, `72hundo`                                                                                                  |
 | Hogwarts Challenge       | `hc`         | `hogwartschallenge`                                                                                                                |
 | Wizarding World          | `ww`         | `wizardingworld`                                                                                                                   |
+
+# Example
+`!run ce hp 1pc 100gless --player=nixxo` -> Looks for the most recent run in the HP Category Extensions board for HP1 PC 100% Glitchless for player "nixxo".
