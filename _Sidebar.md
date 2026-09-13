@@ -7,4 +7,5 @@ Navigate the wiki with these pages:
   * [Multi Runs](https://github.com/SuperSajuuk/hpsr-pb-bot/wiki/LR-Multiruns)
     * [Harry Potter](https://github.com/SuperSajuuk/hpsr-pb-bot/wiki/MR-Harry-Potter)
   * [LEGO Games (Complex)](https://github.com/SuperSajuuk/hpsr-pb-bot/wiki/LR-LEGO-Complex)
+    * [LEGO Harry Potter](https://github.com/SuperSajuuk/hpsr-pb-bot/wiki/LEGO-Harry-Potter)
 * [Personal Bests](https://github.com/SuperSajuuk/hpsr-pb-bot/wiki/Personal-Bests)
