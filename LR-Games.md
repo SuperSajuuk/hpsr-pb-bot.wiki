@@ -1,4 +1,4 @@
-This is the list of supported values that can be used in the <game> parameter of /run/.
+This is the list of supported values that can be used in the `<game>` parameter of /run/.
 
 Primary is the most common value that would be used to reference this game or mode. Aliases is for any other values that are mapped internally to the same game for convenience. If there are no aliases, the cell will be blank.
 
