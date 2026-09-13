@@ -64,4 +64,5 @@ All uses of `!pb` support the `--player=<player_name>` override. This argument i
 - `!pb hp1 pc any --player=nixxo` -> Looks for the PB in HP1 PC Any% for player "nixxo".
 - `!pb hp1 ps1 100 --player=nixxo` -> Looks for the PB in HP1 PS1 100% for player "nixxo".
 - `!pb hp1 ps1 100` -> Looks for the PB in HP1 PS1 100% for the channel owner.
-- `!pb hpce hp1pc 100gless --player=nixxo` -> Looks for the PB in the HP Category Extensions board for HP1 PC 100% Glitchless.
+- `!pb hpce hp1pc 100gless --player=nixxo` -> Looks for the PB in the HP Category Extensions board for HP1 PC 100% Glitchless for player "nixxo".
+- `!pb hpmulti fs any` -> Looks for the PB in the HP Multirun board for Full Series Any% for the channel owner.
