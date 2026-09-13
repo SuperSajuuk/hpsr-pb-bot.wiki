@@ -1,6 +1,6 @@
 This page documents the requirements around the /pb/ endpoint, and its extended functionality.
 
-> [!INFORMATION]
+> [!NOTE]
 > At some point, internal handling of the /pb/ endpoint will be brought into alignment with the logic for the /run/ endpoint, so that sub-categories can be part of the "flags" optional argument. For now, "flags" in PB is only for setting console/emulator or a player override.
 
 > [!WARNING]
