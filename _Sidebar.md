@@ -1,5 +1,7 @@
 Navigate the wiki with these pages:
 
+* [Individual Runs](https://github.com/SuperSajuuk/hpsr-pb-bot/wiki/Individual-Runs)
+  * [Harry Potter](https://github.com/SuperSajuuk/hpsr-pb-bot/wiki/IL-Harry-Potter)
 * [Latest Runs](https://github.com/SuperSajuuk/hpsr-pb-bot/wiki/Latest-Runs)
   * [Supported Games](https://github.com/SuperSajuuk/hpsr-pb-bot/wiki/LR-Games)
   * [Category Extensions](https://github.com/SuperSajuuk/hpsr-pb-bot/wiki/LR-Category-Extensions)
