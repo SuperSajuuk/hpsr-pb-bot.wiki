@@ -20,3 +20,8 @@ Category Extensions, Multiruns and LEGO Games (Complex) are mode switchers. Plea
 | LEGO Games (Complex Boards)                 | `lego`  |                  |
 
 If your game is not currently supported, you can request that support be added via the Issues tracker.
+
+# Game Pages
+For details about specific games [main boards only], refer to these links below:
+
+* [Harry Potter - Main](https://github.com/SuperSajuuk/hpsr-pb-bot/wiki/Harry-Potter)
