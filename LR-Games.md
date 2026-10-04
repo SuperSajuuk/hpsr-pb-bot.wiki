@@ -21,6 +21,8 @@ Category Extensions, Multiruns and LEGO Games (Complex) are mode switchers. Plea
 | Shrek 2                                                      | `shrek2`  | `s2`                                      |
 | SpongeBob SquarePants: Battle for Bikini Bottom - Rehydrated | `ssbfbbr` | `bfbbr`                                   |
 | Tomb Raider: The Angel of Darkness                           | `traod`   | `angelofdarkness`, `aod`, `tombraideraod` |
+| Kao the Kangaroo: Round 2                                    | `kao2`    | `ktk2`, `ktkr2`                           |
+| Prince of Persia: Warrior Within                             | `popww`   | `warriorwithin`                           |
 | Hogwarts Legacy                                              | `legacy`  | `hl`, `hogwartslegacy`                    |
 | Category Extensions                                          | `ce`      |                                           |
 | Multiruns                                                    | `multi`   | `mr`, `multirun`                          |
