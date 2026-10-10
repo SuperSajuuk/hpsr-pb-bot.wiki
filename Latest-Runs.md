@@ -49,7 +49,7 @@ This is an optional argument after `<category>`: it supports any additional valu
 
 Category extensions, multiruns and complex LEGO Games boards have additional values or requirements, please refer to the relevant subpage for additional arguments that are needed.
 
-All uses of `!run` support the `--player=<player_name>` override. This argument is used when you are looking for a run from a player who is not defined in the `<owner>` parameter of the /run/ route.
+The /run/ endpoint (and thus the !run command) supports all flag modifiers. For a description on how this works, see the [Flags page](https://github.com/SuperSajuuk/hpsr-pb-bot/wiki/Flags)
 
 # Examples
 - `!run hp1 pc any --player=nixxo` -> Looks for the most recent run in HP1 PC Any% for player "nixxo".
