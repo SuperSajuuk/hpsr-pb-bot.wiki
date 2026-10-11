@@ -15,8 +15,6 @@ Called by: `--position=`, `--pos=` or `--place=`
 This flag is used to find a run at a specific position on the leaderboard. Its an alternative to `--player` when the name of the runner at a specific position is not known, but you know that someone has a run at that position. When using this flag, the place number to look for is defined after the equals sign. For example:
 - `--position=8` will find the run located at position 8
 
-Currently, this is capped to only allowing you to return runs up to position 200. This limit will be increased in future.
-
 # Player
 Called by: `--player=` or `--p=`
 
