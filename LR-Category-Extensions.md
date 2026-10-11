@@ -16,5 +16,6 @@ The following Category Extension "games" are supported. These are provided in th
 | Harry Potter Category Extensions      | `hp`     |
 | LEGO Harry Potter Category Extensions | `legohp` |
 | Ratchet & Clank Category Extensions   | `rac`    |
+| Hogwarts Legacy Category Extensions   | `legacy` |
 
 Please refer to the sub-pages (sidebar) for guidance on each individual Category Extension board, including values that need to be part of the [flags] parameter.
