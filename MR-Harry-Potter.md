@@ -20,12 +20,12 @@ The following categories are supported. These are the sub-categories under each 
 
 The value used for a category -- whether it is the primary value, or an alias -- must be part of the [flags] argument. See the examples for more information.
 
-| Category         | Primary | Aliases          |
-|------------------|---------|------------------|
-| Any%             | `any`   |                  |
-| 100%             | `100`   | `hundo`          |
-| All Wizard Cards | `awc`   | `allwizardcards` |
-| No Major Skips   | `nms`   | `nomajorskips`   |
+| Category         | Primary | Aliases                         |
+|------------------|---------|---------------------------------|
+| Any%             | `any`   | `any%`                          |
+| 100%             | `100`   | `hundo`, `100%`                 |
+| All Wizard Cards | `awc`   | `wizardcards`, `allwizardcards` |
+| No Major Skips   | `nms`   | `nomajorskips`                  |
 
 # Example
 `!run multi hp fs any --player=nixxo` -> Looks for the most recent run in the HP Multiruns board for Full Series Any% for player "nixxo".
