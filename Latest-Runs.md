@@ -37,12 +37,16 @@ The primary value is the most likely key that people will use to trigger this ca
 > [!NOTE]
 > This list below only covers standard/generic categories which can be commonly found on speedrun.com. For categories specific to certain game series, refer to the respective game page linked at the bottom of the supported games list.
 
-| Category          | Primary | Aliases                 |
-|-------------------|---------|-------------------------|
-| Any%              | `any`   | `any%`                  |
-| 100%              | `100`   | `hundo`, `100%`         |
-| Glitchless        | `gless` | `glitchless`            |
-| No Major Skips    | `nms`   | `nomajorskips`          |
+> [!INFO]
+> Game-specific categories are joined internally to the below generic categories within the program. Therefore, any categories below are always available, alongside those game-specific categories which exist.
+
+| Category          | Primary | Aliases           |
+|-------------------|---------|-------------------|
+| Any%              | `any`   | `any%`            |
+| 100%              | `100`   | `hundo`, `100%`   |
+| Glitchless        | `gless` | `glitchless`      |
+| No Major Skips    | `nms`   | `nomajorskips`    |
+| No Major Glitches | `nmg`   | `nomajorglitches` |
 
 # Flags
 This is an optional argument after `<category>`: it supports any additional values that users may include.
