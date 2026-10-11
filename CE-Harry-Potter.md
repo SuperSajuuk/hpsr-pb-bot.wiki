@@ -14,7 +14,7 @@ NB: Multiruns top-board should NOT be confused with the Multiruns mode.
 | 5PC         | `5pc`    | `hp5pc`                            |
 | 6PC         | `6pc`    | `hp6pc`                            |
 | Single Year | `sy`     | `singleyear`                       |
-| Insane%     | `insane` | `ins`                              |
+| Insane%     | `insane` | `ins`, `insane%`                   |
 | Multiruns   | `mr`     | `hpmr`, `multiruns`, `hpmultiruns` |
 | 1PS1        | `1ps1`   | `hp1ps1`                           |
 | 2PS1        | `2ps1`   | `hp2ps1`                           |
