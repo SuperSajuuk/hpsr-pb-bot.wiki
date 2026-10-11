@@ -5,15 +5,19 @@ This is a full list of categories relevant to main boards and ILs for Harry Pott
 - [LEGO Harry Potter](https://github.com/SuperSajuuk/hpsr-pb-bot/wiki/LEGO-Harry-Potter)
 
 # Main Boards
-| Category          | Primary | Aliases                                                      |
-|-------------------|---------|--------------------------------------------------------------|
-| Any% No EDS       | `noeds` | `anynoeds`, `any%noeds`                                      |
-| All Wizard Cards  | `awc`   | `allwizardcards`                                             |
-| Warpless          | `wl`    | `warpless`                                                   |
-| Boostless         | `bl`    | `boostless`                                                  |
-| Beat Hogwarts Cup | `bhc`   | `hogwarts`, `hogwartscup`, `beathogwarts`, `beathogwartscup` |
-| Beat World Cup    | `bwc`   | `world`, `worldcup`, `beatworld`, `beatworldscup`            |
-| Beat the Tutorial | `btt`   | `tutorial`, `beattutorial`, `beatthetutorial`                |
+| Category          | Primary | Aliases                                                                       |
+|-------------------|---------|-------------------------------------------------------------------------------|
+| Any% No EDS       | `noeds` | `anynoeds`, `any%noeds`                                                       |
+| All Wizard Cards  | `awc`   | `allwizardcards`                                                              |
+| Warpless          | `wl`    | `warpless`                                                                    |
+| Boostless         | `bl`    | `boostless`                                                                   |
+| Beat Hogwarts Cup | `bhc`   | `hogwarts`, `hogwartscup`, `beathogwarts`, `beathogwartscup`                  |
+| Beat World Cup    | `bwc`   | `world`, `worldcup`, `beatworld`, `beatworldscup`                             |
+| Beat the Tutorial | `btt`   | `tutorial`, `beattutorial`, `beatthetutorial`                                 |
+| All Requirements  | `ar`    | `allreq`, `allreqs`, `requirements`, `allrequirements`                        |
+| All Shields       | `as`    | `shields`, `alls`, `allshields`                                               |
+| Any% NSC          | `nsc`   | `nosavecorrupt`, `anynsc`, `anynosavecorrupt`, `any%nsc`, `any%nosavecorrupt` |
+| All Crests        | `ac`    | `crests`, `allc`, `allcrests`                                                 |
 
 # ILs
 If the aliases column is empty for a specific row, then there are no defined aliases:
