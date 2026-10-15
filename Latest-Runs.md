@@ -60,4 +60,4 @@ The /run/ endpoint (and thus the !run command) supports all flag modifiers. For 
 - `!run hp1 ps1 100 --player=nixxo` -> Looks for the most recent run in HP1 PS1 100% for player "nixxo".
 - `!run hp1 ps1 100` -> Looks for the most recent run in HP1 PS1 100% for the channel owner.
 - `!run hp1 ps1 any --world-record` -> Looks for the current world record in HP1 PS1 Any%
-- `!run hp1 ps1 100 --position=9` -> Looks for the run in HP1 PS1 100% at position 7 on the leaderboard.
+- `!run hp1 ps1 100 --position=9` -> Looks for the run in HP1 PS1 100% at position 9 on the leaderboard.
