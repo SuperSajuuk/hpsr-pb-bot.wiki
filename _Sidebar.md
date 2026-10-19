@@ -11,4 +11,6 @@ Navigate the wiki with these pages:
   * [LEGO Games (Complex)](https://github.com/SuperSajuuk/hpsr-pb-bot/wiki/LR-LEGO-Complex)
     * [LEGO Harry Potter](https://github.com/SuperSajuuk/hpsr-pb-bot/wiki/LEGO-Harry-Potter)
 * [Personal Bests](https://github.com/SuperSajuuk/hpsr-pb-bot/wiki/Personal-Bests)
-* [Flags](https://github.com/SuperSajuuk/hpsr-pb-bot/wiki/Flags)
+* Information
+  * [Flags](https://github.com/SuperSajuuk/hpsr-pb-bot/wiki/Flags)
+  * [Shortcuts](https://github.com/SuperSajuuk/hpsr-pb-bot/wiki/Shortcuts)
