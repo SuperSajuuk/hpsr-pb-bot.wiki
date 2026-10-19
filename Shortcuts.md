@@ -1,0 +1,23 @@
+Shortcuts is a system which allows for a short-form command invocation to be automatically expanded into a longer-form command invocation. The idea of shortcuts is to allow for those game boards in which the top-level category represents games: this is almost always seen on game boards which cover trilogy's, such as the Crash Bandicoot N. Sane Trilogy.
+
+# Usage + Example
+Shortcuts work in the same way as if you were calling a normal game board. The difference is that, instead of the "game" argument being the top-level game name defined in the config, you instead refer to an alias of that game.
+
+This is best described with a visual example. Suppose you want to look at the Crash Bandicoot 2: Cortex Strikes Back Any% category under the N. Sane Trilogy. There are two ways to refer to it.
+
+The standard method -- which always works -- would be to do this:
+```
+!run cnst pc crash2 any%
+```
+In this instance, cnst is the alias/short-form text referring to the Crash Bandicoot: N. Sane Trilogy game board, in much the same way as if you were looking up Hogwarts Legacy. The "category" keyword -- the third argument in this command -- is instead a reference to the game name of CB2: Cortex Strikes Back, because technically that is the top-level category. The actual "category" -- any% -- is bundled into the flags system that we already use.
+
+However, in most cases, the N. Sane Trilogy is just a place for 3 games and so we don't really need to know about it. As a result of the shortcuts system, we can do this:
+```
+!run c2nst pc any%
+```
+In the background, the program automatically knows that c2nst is a shortcut to the cnst game and the board crash2, so it sets all the game metadata to be that of "cnst", as if that had been provided by the user: the existing category "value" is pushed out into the flags system and the category is overwritten to be set to "crash2".
+
+# Notes
+Not all games use the shortcuts system. This is provided solely for convenience on a selected number of trilogy game boards where the "game" is defined in the top-level category: often for remasters or re-releases where there's still an older version of the game that exist.
+
+Please check the relevant game-specific article for more details on whether a game series supports shortcuts. If it does, there will be a section devoted to the shortcut formats that can be used.
