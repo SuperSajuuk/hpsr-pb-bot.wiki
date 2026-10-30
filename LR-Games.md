@@ -44,3 +44,4 @@ For details about specific games [main boards only], refer to these links below.
 * [Crash Bandicoot Series](https://github.com/SuperSajuuk/hpsr-pb-bot/wiki/Crash-Bandicoot-Series)
 * [The Elder Scrolls Series](https://github.com/SuperSajuuk/hpsr-pb-bot/wiki/The-Elder-Scrolls-Series)
 * [Resident Evil Series](https://github.com/SuperSajuuk/hpsr-pb-bot/wiki/Resident-Evil-Series)
+* [Miscellaneous Games](https://github.com/SuperSajuuk/hpsr-pb-bot/wiki/Miscellaneous-Games)
