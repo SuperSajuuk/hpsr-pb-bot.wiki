@@ -9,7 +9,7 @@ Resident Evil 1 uses "platform-ordering", so the "main category" described below
 | Chris    | `chris` | `c`     |
 
 ## Additional Metadata
-This game supports the following additional metadata values:
+This game supports the following additional metadata values, in addition to the standard flags values:
 
 > [!NOTE]
 > The "Extends Category?" column defines if the Metadata Name text is displayed in the output string after processing.
