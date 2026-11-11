@@ -10,3 +10,5 @@ Use the sub-pages to navigate per-game specific requirements and other relevant 
   - Describes the flags system for random arguments and defined keywords.
 - [Shortcuts](/SuperSajuuk/hpsr-pb-bot/wiki/Shortcuts)
   - Describes the shortcuts system which allows for short-form commands to be dynamically expanded into a longer form command invocation for convenience.
+- [Ordering](/SuperSajuuk/hpsr-pb-bot/wiki/Ordering)
+  - Describes the ordering system used internally to simplify route invocations.
