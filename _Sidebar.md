@@ -14,3 +14,4 @@ Navigate the wiki with these pages:
 * Information
   * [Flags](https://github.com/SuperSajuuk/hpsr-pb-bot/wiki/Flags)
   * [Shortcuts](https://github.com/SuperSajuuk/hpsr-pb-bot/wiki/Shortcuts)
+  * [Ordering](https://github.com/SuperSajuuk/hpsr-pb-bot/wiki/Ordering)
