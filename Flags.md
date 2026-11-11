@@ -22,6 +22,8 @@ This flag is used to find the run by a specifically named individual on the lead
 
 Be aware that the name given in position must be the name used on speedrun.com: don't use Twitch usernames in this argument.
 
+The /pb/ endpoint does not support the --player flag: this can only be used in /run/ and /il/ routes.
+
 Example:
 - `--player=supersajuuk` will find a run by player "supersajuuk" on the leaderboard
 
