@@ -18,4 +18,6 @@ The following Category Extension "games" are supported. These are provided in th
 | Ratchet & Clank Category Extensions   | `rac`    |
 | Hogwarts Legacy Category Extensions   | `legacy` |
 
-Please refer to the sub-pages (sidebar) for guidance on each individual Category Extension board, including values that need to be part of the [flags] parameter.
+For details about specific games, refer to these links below:
+
+* [Harry Potter](https://github.com/SuperSajuuk/hpsr-pb-bot/wiki/CE-Harry-Potter)
