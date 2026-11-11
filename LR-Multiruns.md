@@ -16,4 +16,5 @@ The following Multirun "games" are supported. These are provided in the "platfor
 | Harry Potter Multiruns         | `hp`     |
 | Multiple Ratchet & Clank Games | `rac`    |
 
-Please refer to the sub-pages (sidebar) for guidance on each individual Multirun board, including values that need to be part of the [flags] parameter.
+For details about specific games, refer to these links below:
+* [Harry Potter](https://github.com/SuperSajuuk/hpsr-pb-bot/wiki/MR-Harry-Potter)
