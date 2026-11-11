@@ -16,4 +16,5 @@ The following LEGO Games "games" are supported. These are provided in the "platf
 | LEGO Harry Potter Years 1-4 | `hp14` |
 | LEGO Harry Potter Years 5-7 | `hp57` |
 
-Please refer to the sub-pages (sidebar) for guidance on each individual LEGO game board, including values that need to be part of the [flags] parameter.
+For details about specific games, refer to these links below:
+* [LEGO Harry Potter](https://github.com/SuperSajuuk/hpsr-pb-bot/wiki/LEGO-Harry-Potter)
