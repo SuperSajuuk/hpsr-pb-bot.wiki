@@ -9,5 +9,6 @@ Navigate the wiki with these pages:
 * [Personal Bests](https://github.com/SuperSajuuk/hpsr-pb-bot/wiki/Personal-Bests)
 * Information
   * [Flags](https://github.com/SuperSajuuk/hpsr-pb-bot/wiki/Flags)
-  * [Shortcuts](https://github.com/SuperSajuuk/hpsr-pb-bot/wiki/Shortcuts)
   * [Ordering](https://github.com/SuperSajuuk/hpsr-pb-bot/wiki/Ordering)
+  * [Platforms](https://github.com/SuperSajuuk/hpsr-pb-bot/wiki/Platforms)
+  * [Shortcuts](https://github.com/SuperSajuuk/hpsr-pb-bot/wiki/Shortcuts)
