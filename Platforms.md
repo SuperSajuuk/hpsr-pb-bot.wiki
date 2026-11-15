@@ -2,6 +2,8 @@ This is a list of all supported platforms that can be used in all of the routes 
 
 Any platform not listed here can be added relatively quickly: this is just to keep the system focused on what would be considered "standard platforms".
 
+XBOX is a generic identifier for the Microsoft Xbox console, regardless of variants. It's included because several speedrun.com boards tend to define it as "XBOX", but others include X360, Xbox One and so on. Where possible, try to use a more specific identifier, but XBOX should work similarly to the others.
+
 | Code     | Platform             |
 |----------|----------------------|
 | `pc`     | PC                   |
