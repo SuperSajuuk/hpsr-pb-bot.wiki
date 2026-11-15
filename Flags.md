@@ -15,6 +15,21 @@ Called by: `--position=`, `--pos=` or `--place=`
 This flag is used to find a run at a specific position on the leaderboard. Its an alternative to `--player` when the name of the runner at a specific position is not known, but you know that someone has a run at that position. When using this flag, the place number to look for is defined after the equals sign. For example:
 - `--position=8` will find the run located at position 8
 
+# Total Runs
+Called by: `--total-runs` or `--tr`
+
+> [!NOTE]
+> This flag only works on the /run/ endpoint and does nothing on ILs or PBs.
+
+This flag is used to give you some basic details around runs on the defined board. It'll tell you the number of runs which are verified (and not obsolete), obsolete, rejected and unverified. It'll also provide the most recent verified run (runner and a link) for convenience.
+
+All other flags are ignored when this is provided, as this is more about providing basic info, rather than telling you about specific runs.
+
+Currently only works on "normal" boards, and will do nothing when used on Custom Content, Category Extensions, Multiruns or LEGO Complex boards.
+
+Example:
+- `!run hp2 ps2 noeds emulator --total-runs` [as a chat command] will return the metadata about HP2 PS2 No EDS Emulator runs.
+
 # Player
 Called by: `--player=` or `--p=`
 
