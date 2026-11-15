@@ -15,19 +15,9 @@ Game is either a supported game that can be looked up on main boards, or a mode 
 For the list of supported games/values for this parameter, refer to [Supported Games](/SuperSajuuk/hpsr-pb-bot/wiki/LR-Games).
 
 # Platform
-These codes are based on a normal run. If you have set the `game` argument to Category Extensions, Multiruns or LEGO Games (Complex), please refer to the appropriate sub-page for relevant values that fit into this parameter.
+If you have set the `game` argument to Category Extensions, Multiruns or LEGO Games (Complex), please refer to the appropriate sub-page for relevant values that fit into this parameter.
 
-| Code   | Platform             |
-|--------|----------------------|
-| `ps1`  | PlayStation 1        |
-| `ps2`  | PlayStation 2        |
-| `ps3`  | PlayStation 3        |
-| `psp`  | PlayStation Portable |
-| `gba`  | Game Boy Advance     |
-| `gbc`  | Game Boy Colour      |
-| `gcn`  | Nintendo GameCube    |
-| `xbox` | Microsoft Xbox 360   |
-| `pc`   | PC                   |
+A list of supported platforms can be found on the [Platforms page](https://github.com/SuperSajuuk/hpsr-pb-bot/wiki/Platforms).
 
 # Categories 
 These codes are based on normal run boards. As before, if you are looking for details relating to Category Extensions, Multiruns or LEGO Games, refer to the appropriate sub-pages.
